@@ -1,5 +1,3 @@
-# Git
-
 ## What is Git
 
 Git is a **distributed version control system** developed by Linus Torvalds in 2005.  
