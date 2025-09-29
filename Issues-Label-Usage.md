@@ -1,5 +1,3 @@
-# Issue Labels Guide
-
 This project uses GitHub's default issue labels, with one custom addition. Here's what each label means:
 
 | Label             | Description                                      |
