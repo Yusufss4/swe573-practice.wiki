@@ -34,7 +34,7 @@ Explain this later, but we basically use Gitflow with releases. Also we use conv
 
 ## Gitflow
 
-To learn more about Gitflow, I followed the video below and read the given doc.
+To learn more about Gitflow, I read the given doc.
 
 Basically Gitflow is a branching model that organizes work around *feature*, *release*, *hotfix*, *develop*, and *main* branches.    
 
