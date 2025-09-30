@@ -4,7 +4,7 @@ For this study, I first used ChatGPT to learn about using Wikidata queries and A
 
 Later, because I am a fan of archaeology, I wanted to find the currently documented archaeological sites located in Turkey. For this, I asked ChatGPT to create a SPARQL query (query languange used by WikiData).
 
-```
+```sparql
 SELECT ?site ?siteLabel
 WHERE {
   ?site wdt:P31 wd:Q839954;        # instance of archaeological site
@@ -37,7 +37,7 @@ It returned a list with 1,177 documented archaeological sites. Here is a small p
 Later I realized that there were duplicates in the list, since some sites are connected to multiple locations.
 To remove duplicates, I used the DISTINCT feature in SPARQL which again I learned via a promp to ChatGPT.
 
-```
+```sql
 SELECT DISTINCT ?site ?siteLabel
 WHERE {
   ?site wdt:P31 wd:Q839954;   # instance of archaeological site
