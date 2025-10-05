@@ -11,3 +11,90 @@ This is a conceptual idea for a virtual public space designed for exchange of un
 **"TimeBank" Currency:** To make exchanges fair and accessible, the platform uses a "TimeBank" system. Every user contributes and receives value in hours, not money. One hour of service equals one "TimeBank" hour, whether it’s preparing a meal, tutoring in math, telling stories, or helping with a household task. Importantly, the system encourages reciprocity: users both give and receive services. There is no “only provider” or “only consumer” mode — the balance of giving and receiving ensures a healthy, cooperative exchange.
 
 **Community Forums:** Beyond one-to-one exchanges, the platform includes forums and discussion groups where people can share ideas, collaborate on projects, tell stories, or organize collective activities. These forums are the Commons of the platform — places for community bonding, creativity, and mutual encouragement.
+
+# Initial Requirement Elicit
+
+## Users & Roles
+
+- What roles exist (member, moderator, admin, guest/visitor)?
+- How are moderators selected and scoped (by city, by community)?
+- What profile fields are required/optional (name, photo, bio, skills, languages)?
+- Do we need user verification (email, phone, social media)?
+- Do we require identity or background checks? If yes, how and when?
+- What would be the difference between guest users and registered members?
+- **What would be on the user profile page? Feedback, ratings, badges, history of posts?** 
+
+## Service Posting (Offers & Needs)
+
+### Posts
+
+- What fields are required for a post (title, tags, location radius, availability, time estimate)?
+- How long do posts stay active; what’s the expiration/renew policy?
+- **Do we allow photos/attachments for posts? Size/type limits?**
+
+### Map & Geolocation
+
+- Will the user set a location for each post? 
+- Do we store exact addresses or approximate areas (privacy)?
+- **How is location set (pin, address lookup, neighborhood name)?**
+
+### Semantic Tags
+
+- Who defines the initial tag taxonomy?
+- **Can users propose new tags; how are they approved/merged?**
+- Do tags support synonyms/aliases (e.g., “childcare” ~ “babysitting”)?
+
+### Matching & Discovery
+
+- **How should matching work: by tags, distance, availability, language, accessibility needs?**
+- How are posts categorized (offer vs need, one or both)? How we are going to show them in the UI?
+- **Do users see a ranked list, a map, or both?**
+- Can users “follow” tags or neighborhoods or users?
+
+## TimeBank Currency
+
+- Is it strictly 1 hour = 1 credit across all services?
+- **Minimum billable unit (15/30/60 min)?**
+- When are hours transferred (upon acceptance, completion, or after confirmation by both parties)?
+- Are transfers reversible (disputes, cancellations)?
+- How much credit will users start with?
+
+## Workflow (End-to-End)
+
+- **What is the detailed flow from “post” → “match” → “message” → “schedule” → “complete” → “transfer hours” → “feedback”?**
+- For example, when the users agree, what happens to offers and needs? Does it get marked as “in progress” or removed from listings? What if they want to keep it open for others? Until when?
+- Who can cancel at which step and what happens to time credits?
+- Do we need an “availability calendar” for members?
+
+### Messaging & Notifications
+
+- In-app messaging only or email/SMS bridges?
+- What notifications are needed (new match, message, reminder, completion request)?
+
+### Feedback, Trust & Safety
+
+- Is there a lightweight feedback note (text + optional “would collaborate again” toggle) instead of ratings?
+- How are reports/abuse handled (who sees, outcomes)?
+- Safety features (block user, share safety tips, verify phone/email)?
+
+## Moderation & Admin Panel
+
+- What dashboards do moderators need (flagged posts, reports, dispute queue, tag proposals, new user signups)?
+- What actions can mods take (hide, edit, freeze account, restore)?
+- Audit logs: what’s recorded and for how long?
+
+## Community Forums (“Commons”)
+
+- What spaces exist (topics, groups, neighborhoods)?
+- Content types (posts, events, polls, pinned resources)?
+- Moderation rules aligned with service posts or separate?
+
+## Onboarding & Education
+
+- First-time user tour?
+- Quick post templates (e.g., “Homework help,” “Grocery pickup”)?
+- Safety and etiquette tips at key moments (posting, messaging, meeting)?
+
+## Legal & Privacy
+
+...
