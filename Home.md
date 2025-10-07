@@ -1,4 +1,3 @@
-🐝 Check the right column for the pages. 🐝
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⣠⣤⢴⢤⣄⠀⢀⣀⣠⣤⡤⠴⠲⢶⣿⣿⣿⣿⣿⣶⣤⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
@@ -18,4 +17,6 @@
 * _Beneath the stars, our work begun._
 * _No voice alone, no task undone,_
 * _We build as many, stand as one._
+
+Check the right column for the pages. 🐝
 
