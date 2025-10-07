@@ -95,10 +95,6 @@ This is a conceptual idea for a virtual public space designed for exchange of un
 - Quick post templates (e.g., “Homework help,” “Grocery pickup”)?
 - Safety and etiquette tips at key moments (posting, messaging, meeting)?
 
-## Legal & Privacy
-
-...
-
 # Initial Functional Requirements
 
 ## Functional Requirements
