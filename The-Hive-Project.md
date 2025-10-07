@@ -114,37 +114,27 @@ This is a conceptual idea for a virtual public space designed for exchange of un
 * Users can express interest in an offer or a need.
 * Users can schedule a service time with each other.
 * Both users can mark a service as completed.
-* A “TimeBank” system keeps track of earned and spent hours.
-* One hour of service equals one TimeBank hour.
 * Users can view their balance and service history.
 * Users can leave short feedback after a service.
 * Users can report inappropriate content or behavior.
 * Moderators can review and remove reported posts or users.
 * Admins can manage users, tags, and global settings.
 * Posts and users can be blocked or hidden by moderators.
-* The system sends notifications for new messages or requests.
 * Tags are used to describe services such as “cooking,” “tutoring,” or “companionship.”
 * Users can participate in community forums to share ideas or organize events.
 * Users can choose privacy settings for visibility of their posts and profiles.
 * Location is shown approximately, not as an exact address.
-* Users can delete their account or download their data.
 * Users can open disputes for incorrect or unfair time transfers.
-* The platform supports accessibility features like keyboard navigation and screen readers.
-* The system supports multiple languages in the future.
 
 ## Non-Functional Requirements
 * The system should be available 99.5% of the time.
 * The map and search results should load within a few seconds.
-* The platform should handle thousands of users and posts without slowdown.
 * All communication must be encrypted (HTTPS).
 * Passwords must be securely stored and protected.
 * Personal data must be encrypted and not shared publicly.
 * The platform should protect against spam, abuse, and security attacks.
 * User data should be backed up daily and restorable.
 * The platform should be easy to navigate and mobile-friendly.
-* The interface should be usable by people with disabilities.
 * The design should work on all major browsers and mobile devices.
 * The system should store logs and errors for maintenance and debugging.
 * The codebase should be easy to maintain and update.
-* The platform should comply with privacy and data protection laws.
-* The system should provide clear Terms of Use and Community Guidelines.
