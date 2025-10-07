@@ -14,8 +14,8 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠛⠿⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣤⠤⠴⠿⠟⠛⠛⠋⠉⠉⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠛⠟⠛⠛⠋⠉⠉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 
-_For the Hive, we rise as one,_
-_Beneath the stars, our work begun._
-_No voice alone, no task undone,_
-_We build as many, stand as one._
+* _For the Hive, we rise as one,_
+* _Beneath the stars, our work begun._
+* _No voice alone, no task undone,_
+* _We build as many, stand as one._
 
