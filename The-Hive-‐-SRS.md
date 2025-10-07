@@ -194,3 +194,14 @@ Specify schedule for delivery of the software product.
 <!-- ieee 15288:2015 -->
 
 ## 5. Appendixes
+> This section contains any additional information that supports the understanding of the SRS. This may include, but is not limited to:
+* Analysis models
+* Issues list
+* To be determined (TBD) list
+* Glossary
+* Index
+* List of figures
+* List of tables
+* List of definitions
+
+### 5.1 Glossary
