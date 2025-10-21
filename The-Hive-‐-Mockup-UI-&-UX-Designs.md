@@ -1,6 +1,6 @@
 ## Figma
 
-[The Hive Mockup Screens Figma](https://www.figma.com/make/OlezttiIMSgYebtAUI22DN/Authenticated-User-Dashboard?node-id=0-4&t=TlkgwhXZLQMTBMER-1)
+[The Hive Mockup Screens Figma](https://www.figma.com/make/OlezttiIMSgYebtAUI22DN/Authenticated-User-Dashboard?fullscreen=1)
 
 ## Screens
 
