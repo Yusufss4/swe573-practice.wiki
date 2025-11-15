@@ -20,16 +20,17 @@ This lesson learned documentation is written after the customer presentation dem
 
 ## Configuration Management Reflection
 
-- LLMs did the most of the configurations such as database, fronend and backend connections by using .env files.  So probably right now all the values are default and application could be easy to hack.
-- In the deployment the reasons I got problems because of the configurations. I could not fix in the time because I actually did’nt know how the application was engaging with the configuration files.
-- For the next time, my goal will be to learn what parts of applications are connected with what by using which configuration.
-- Docker is really usefull for running our application with one line.
+- LLMs did most of the configurations such as database, frontend, and backend connections by using .env files. So probably right now all the values are default and the application could be easy to hack.
+- In the deployment, the reason I had problems was because of the configurations. I could not fix them in time because I actually didn’t know how the application was engaging with the configuration files.
+- For next time, my goal will be to learn which parts of the application are connected with what, and through which configuration.
+- Docker is really useful for running our application with one line.
+
 
 ## Use of AI Reflection
 
 - ChatGPT and Gemini is used for refining the SRS and user scenerios. Figma AI is used for Mockup frontend designs. For backend and frontend mostly Claude 4.5 is used.
 - I realized that they are really slow, especially while Claude 4.5 is developing a feature sometimes I had to wait 10-15 minutes. Really disturbing the developer experience. To eliminate this, I think application should be divided such a way that multiple agents could work together.
-- Because that I’m an embedded software developer and I spent most of my time writing C application for low-level devices my experience about frontend or backend, or application development is non-existent. So for me without AI this project would be near impossible.
+- Because that I’m an embedded software developer and I spent most of my time writing C application for low-level devices, my experience about frontend or backend, or application development is non-existent. So for me without AI this project would be near impossible.
 - AI is an excellent tool for MVPs or customer-facing tools because your goal is to show how an application might look or to gauge the customer's willingness. You're also learning things you hadn't considered until you have a working application, so it's valuable for that as well.
 - For a real application that will be used by actual people, if you can't or don't review what the AI is producing, you'll end up with extremely spaghetti code, and it will spiral into trash code.
 - An SRS was extremely helpful for the AI. Without it, I would have had to enter many more prompts and provide much more context. So in my next projects, I won’t just dive into programming. I’ll start by writing an SRS.
