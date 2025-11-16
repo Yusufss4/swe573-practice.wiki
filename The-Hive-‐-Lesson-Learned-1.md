@@ -86,6 +86,5 @@ I could not deploy the application in time because of the configuration problems
 
 - Update the SRS for missing or confusing points such as chat usage, timeslot usage, location selecting usage.
 - Update the backend for comments, chat, forum, automatic badge transfer. Also refactor and simplify some of the APIs. There are a few duplications.
-- change time selection, add chat, rewrite some parts of the UI.
 - Change time selection with simpler usage, add chat, change some bright colors, refactor code.
 - Fix deployment.
