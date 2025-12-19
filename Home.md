@@ -1,7 +1,7 @@
 # Deliverables
 
 - [Final Project Report]()
-- [Platform Video]()
+- [Platform Video](https://youtu.be/-X_Ng7nBCuQ)
 - [AI Usage Declaration](https://github.com/Yusufss4/swe573-practice/wiki/The-Hive-‐-AI-Usage-Declaration)
 - [Credit & Licenses](https://github.com/Yusufss4/swe573-practice/wiki/The-Hive-‐-Credit-&-Licenses)
 - [Initial Requirements Elicitation](https://github.com/Yusufss4/swe573-practice/wiki/The-Hive-‐-Initial-Requirements-Elicitation)
