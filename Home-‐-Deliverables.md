@@ -6,7 +6,7 @@
 - [Credit & Licenses](https://github.com/Yusufss4/swe573-practice/wiki/The-Hive-‐-Credit-&-Licenses)
 - [Initial Requirements Elicitation](https://github.com/Yusufss4/swe573-practice/wiki/The-Hive-‐-Initial-Requirements-Elicitation)
 - [Installation Procedure](https://github.com/Yusufss4/swe573-practice/wiki/The-Hive-‐-Installation-Procedure)
-- [Lesson Learned 1](https://github.com/Yusufss4/swe573-practice/wiki/The-Hive-‐-Lesson-Learned-1)
+- [Lesson Learned](https://github.com/Yusufss4/swe573-practice/wiki/The-Hive-‐-Lesson-Learned-1)
 - [Mockup UI & UX Designs](https://github.com/Yusufss4/swe573-practice/wiki/The-Hive-‐-Mockup-UI-&-UX-Designs)
 - [Project Plan](https://github.com/Yusufss4/swe573-practice/wiki/The-Hive-‐-Project-Plan)
 - [SRS](https://github.com/Yusufss4/swe573-practice/wiki/The-Hive-‐-SRS)
