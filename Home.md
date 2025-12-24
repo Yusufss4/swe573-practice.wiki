@@ -1,6 +1,6 @@
 # Deliverables
 
-- [Final Project Report]()
+- [Final Project Report](https://github.com/Yusufss4/swe573-practice/blob/main/deliverables/Final%20Project%20Report%20-%20Yusuf%20Sava%C5%9F.pdf)
 - [Platform Video](https://youtu.be/-X_Ng7nBCuQ)
 - [AI Usage Declaration](https://github.com/Yusufss4/swe573-practice/wiki/The-Hive-‐-AI-Usage-Declaration)
 - [Credit & Licenses](https://github.com/Yusufss4/swe573-practice/wiki/The-Hive-‐-Credit-&-Licenses)
